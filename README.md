@@ -1,0 +1,2 @@
+# GeoExplorador – Proyecto base
+Abre esta carpeta en Android Studio y sincroniza Gradle. Se conserva la configuración SDK 37 del proyecto de clase. Usa un emulador con Google Play Services y conexión a Internet. La brújula y navegación están proporcionadas. MapaActivity contiene la inicialización de MapView y su ciclo de vida; completa los TODO según el enunciado. El mapa no mostrará cartografía hasta implementar EJ01. No se utiliza persistencia ni API key de Google Maps.
